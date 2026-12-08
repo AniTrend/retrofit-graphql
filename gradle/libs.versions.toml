@@ -30,7 +30,7 @@ coil = "2.7.0"
 
 google-material = "1.14.0"
 
-jetbrains-dokka = "2.3.0"
+jetbrains-dokka = "2.3.1"
 jetbrains-kotlin = "2.5.0"
 symbol-processing = "2.3.15"
 kotlin-metadata-jvm = "2.5.0"
